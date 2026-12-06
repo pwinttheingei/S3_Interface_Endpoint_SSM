@@ -1,0 +1,42 @@
+# Local .terraform directories (all folders / subfolders)
+**/.terraform/
+.terraform.lock.hcl
+
+# Terraform state files and backups (may contain sensitive IDs/data)
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude .tfvars files if they contain secrets or environment overrides
+# (Comment out the next two lines if you want to commit non-secret tfvars)
+*.tfvars
+*.tfvars.json
+
+# Plan and override files
+*.tfplan
+*.tfplan.*
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# OS, editor, and temporary lab files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
